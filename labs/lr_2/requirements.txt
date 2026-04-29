@@ -1,0 +1,22 @@
+# Базовые научные и аналитические пакеты
+numpy
+pandas
+matplotlib
+seaborn
+scipy
+
+# Статистика и временные ряды
+statsmodels
+
+# Машинное обучение
+scikit-learn
+lightgbm
+shap
+
+# Сериализация моделей (автоматически ставится с scikit-learn, но указан явно)
+joblib
+
+# Для запуска в Jupyter
+ipykernel
+
+ipywidgets

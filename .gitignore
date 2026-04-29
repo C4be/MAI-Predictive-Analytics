@@ -1,4 +1,4 @@
 .DS_Store
-./lr_2/data
-./lr_2/models
-./lr_2/.venv
+labs/lr_2/data/
+labs/lr_2/models/
+labs/lr_2/.venv/
